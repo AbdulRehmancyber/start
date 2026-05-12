@@ -1,0 +1,13 @@
+#include <iostream>
+#include <string>
+using namespace std;
+class animal{
+    public:
+      cout<<"animal contructor is called"<<endl;
+}
+class dog{
+    public:
+     cout<<"dog constructor is called"<<endl;
+}
+
+}
